@@ -24,8 +24,7 @@ allow the topography to change with time (for example by particle
 sedimentation).
 
 Conservation of mass for the flow writes in the following way:
-$$\label{Eq:rhomass_cons}
-\frac{\partial \rho_m h}{\partial t} + \frac{\partial \left( \rho_m hu \right)}{\partial x} + \frac{\partial \left( \rho_m hv \right)}{\partial y} = - \sum_{i_s=1}^{n_s}[\rho_{s,i_s} D_{s,i_s})] + \rho_a E_a + \rho^b_{wv} E_{wv},$$
+$$\frac{\partial \rho_m h}{\partial t} + \frac{\partial \left( \rho_m hu \right)}{\partial x} + \frac{\partial \left( \rho_m hv \right)}{\partial y} = - \sum_{i_s=1}^{n_s}[\rho_{s,i_s} D_{s,i_s})] + \rho_a E_a + \rho^b_{wv} E_{wv},$$
 where $D_s$ is the volumetric rate of deposition of solid particles,
 $E_a$ is the volumetric air entrainment rate from the atmosphere, and
 $E_{wv}$ is the volumetric water vapour entrainment, which could occur
