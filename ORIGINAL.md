@@ -157,8 +157,7 @@ $$\mathbf S_1(\mathbf Q) =
 \left[
 \begin{array}{c}
    0 \\
-   - \rho_m  g' h  \\
-   - \rho_m  g'  h  \\
+   - \rho_m  g'  h \frac{\partial B}{\partial y} \\
    0 \\
    0 \\
    \vdots \\
