@@ -157,12 +157,16 @@ $$\mathbf S_1(\mathbf Q) =
 \left[
 \begin{array}{c}
    0 \\
+   -\rho_m  g' h \frac{\partial B}{\partial x} \\
+   -\rho_m  g'  h \frac{\partial B}{\partial y} \\
    0 \\
    0 \\
    \vdots \\
    0
 \end{array}
-\right],\quad
+\right]$$
+
+$$
 \mathbf S_2(\mathbf Q) =
 \left[
 \begin{array}{c}
@@ -182,13 +186,13 @@ entrainment is
 $$\mathbf S_3(\mathbf Q) =
 \left[
 \begin{array}{c}
-   - \sum_{i_s=1}^{n_s}[\rho_{s,i_s} D_{s,i_s}] + \rho_a E_a + \rho_{wv} E_{wv} \\
-   - u \sum_{i_s=1}^{n_s} (\rho_{s,i_s}D_{s,i_s}) \\
-   - v \sum_{i_s=1}^{n_s} (\rho_{s,i_s}D_{s,i_s}) \\
-   - \sum_{i_s=1}^{n_s} ( \rho_{s,i_s} C_{s,i_s} T D_{s,i_s}) + C_a \rho_a T_a E_a  \\
-   - \rho_{s,1} D_{s,1}  \\
+   -\sum_{i_s=1}^{n_s}[\rho_{s,i_s} D_{s,i_s}] + \rho_a E_a + \rho_{wv} E_{wv} \\
+   -u \sum_{i_s=1}^{n_s} (\rho_{s,i_s}D_{s,i_s}) \\
+   -v \sum_{i_s=1}^{n_s} (\rho_{s,i_s}D_{s,i_s}) \\
+   -\sum_{i_s=1}^{n_s} ( \rho_{s,i_s} C_{s,i_s} T D_{s,i_s}) + C_a \rho_a T_a E_a  \\
+   -\rho_{s,1} D_{s,1}  \\
    \vdots \\
-   - \rho_{s,n} D_{s,n}  \\
+   -\rho_{s,n} D_{s,n}  \\
    \rho_{wv} E_{wv}
 \end{array}
 \right].$$
