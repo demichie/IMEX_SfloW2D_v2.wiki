@@ -71,10 +71,7 @@ where viscous forces are particularly large, for example lava flows, but
 are negligible for the applications presented in this work.
 
 It is worth to note that the design of conservative and stable numerical
-schemes for the solution of Eqs.
-([\[Eq:rhomass_cons\]](#Eq:rhomass_cons){reference-type="ref"
-reference="Eq:rhomass_cons"}-[\[Eq:energy_cons\]](#Eq:energy_cons){reference-type="ref"
-reference="Eq:energy_cons"}) is not an easy task. This is because the
+schemes for the solution of mass, momentum and energy equations is not an easy task. This is because the
 numerical solution of mass and momentum equations, even when this
 quantities are conserved, does not necessarily result in an accurate
 description of the mechanical energy balance of the shallow water system
@@ -89,14 +86,8 @@ $$\frac{\partial}{\partial t}\left(  \rho_m h C_v T \right) + \frac{\partial }{\
 $$ -  \sum_{i_s=1}^{n_s} (\rho_{s,i_s}C_{s,i_s} T D_{s,i_s})  + C_a \rho_a T_a E_a + C_{wv} \rho_{wv}^b T_b E_{wv},$$
 
 
-It is also worth to note that the numerical solution of Eqs.
-([\[Eq:rhomass_cons\]](#Eq:rhomass_cons){reference-type="ref"
-reference="Eq:rhomass_cons"}-[\[Eq:yrhomom_cons\]](#Eq:yrhomom_cons){reference-type="ref"
-reference="Eq:yrhomom_cons"},[\[Eq:temp_cons\]](#Eq:temp_cons){reference-type="ref"
-reference="Eq:temp_cons"}) does not guarantee that the total energy is
-conserved. In the following, for the seek of simplicity, we will use the
-temperature equation when writing the system of equations in a more
-compact form and in the description of the numerical schemes.
+It is also worth to note that the numerical solution of the mass ad momentum equations does not guarantee that the total energy is conserved. In the following, for the seek of simplicity, we will use the
+temperature equation when writing the system of equations in a more compact form and in the description of the numerical schemes.
 
 Additional transport equations for the mass of $n_s$ solid classes and
 the water vapour are also considered: 
