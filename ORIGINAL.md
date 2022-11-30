@@ -68,8 +68,7 @@ heat transfer by thermal conduction is neglected, as well as thermal
 radiation. We also remark that we do not consider heating associated
 with friction forces. This term can be important for some application
 where viscous forces are particularly large, for example lava flows, but
-are negligible for the applications presented in this work. The full
-derivation of the energy equation is presented in Appendix A2.
+are negligible for the applications presented in this work.
 
 It is worth to note that the design of conservative and stable numerical
 schemes for the solution of Eqs.
@@ -85,10 +84,11 @@ mixture specific energy and the kinetic energy computed from mass and
 momentum equations. For this reason in some cases, instead of the full
 energy equation as presented above, it is preferable to solve a simpler
 transport equation for the specific thermal energy $C_v T$:
-$$\begin{aligned}
-\nonumber \frac{\partial}{\partial t}\left(  \rho_m h C_v T \right) + \frac{\partial }{\partial x} \left(  C_v T \rho_m h u \right) + \frac{\partial }{\partial y} \left(  C_v T \rho_m h v \right)=  \\
-\\
-\nonumber  -  \sum_{i_s=1}^{n_s} (\rho_{s,i_s}C_{s,i_s} T D_{s,i_s})  + C_a \rho_a T_a E_a + C_{wv} \rho_{wv}^b T_b E_{wv},\end{aligned}$$
+$$\frac{\partial}{\partial t}\left(  \rho_m h C_v T \right) + \frac{\partial }{\partial x} \left(  C_v T \rho_m h u \right) + \frac{\partial }{\partial y} \left(  C_v T \rho_m h v \right)=  $$
+
+$$ -  \sum_{i_s=1}^{n_s} (\rho_{s,i_s}C_{s,i_s} T D_{s,i_s})  + C_a \rho_a T_a E_a + C_{wv} \rho_{wv}^b T_b E_{wv},$$
+
+
 It is also worth to note that the numerical solution of Eqs.
 ([\[Eq:rhomass_cons\]](#Eq:rhomass_cons){reference-type="ref"
 reference="Eq:rhomass_cons"}-[\[Eq:yrhomom_cons\]](#Eq:yrhomom_cons){reference-type="ref"
@@ -99,14 +99,20 @@ temperature equation when writing the system of equations in a more
 compact form and in the description of the numerical schemes.
 
 Additional transport equations for the mass of $n_s$ solid classes and
-the water vapour are also considered: $$\frac{\partial \alpha_{s,i_s} \rho_{s,i_s} h}{\partial t} + \frac{\partial \left( \alpha_{s,i_s} \rho_{s,i_s} hu \right)}{\partial x} + \frac{\partial \left( \alpha_{s,i_s} \rho_{s,i_s} hv \right)}{\partial y} = - \rho_{s,i_s} D_{s,i_s} ,\quad i_s=1,\dots,n_s$$
+the water vapour are also considered: 
+
+$$\frac{\partial \alpha_{s,i_s} \rho_{s,i_s} h}{\partial t} + \frac{\partial \left( \alpha_{s,i_s} \rho_{s,i_s} hu \right)}{\partial x} + \frac{\partial \left( \alpha_{s,i_s} \rho_{s,i_s} hv \right)}{\partial y} = - \rho_{s,i_s} D_{s,i_s} ,\quad i_s=1,\dots,n_s$$
 
 $$\frac{\partial \alpha_{wv} \rho_{wv} h}{\partial t} + \frac{\partial \left( \alpha_{wv} \rho_{wv} hu \right)}{\partial x} + \frac{\partial \left( \alpha_{wv} \rho_{wv} hv \right)}{\partial y} = \rho^b_{wv} E_{wv}$$
 
 Finally, the following equation describes the temporal evolution of the
-topography: $$\frac{\partial B}{\partial t} = \sum_{i_s=1}^{n_s} D_{s,i_s} .$$
+topography: 
 
-Introducing the vector of conservative variables $$\mathbf{Q} = 
+$$\frac{\partial B}{\partial t} = \sum_{i_s=1}^{n_s} D_{s,i_s} .$$
+
+Introducing the vector of conservative variables 
+
+$$\mathbf{Q} = 
     \left(Q_1,\dots,Q_{5+n_s}\right)^T = 
     \left[ 
     \begin{array}{c}
@@ -118,7 +124,9 @@ Introducing the vector of conservative variables $$\mathbf{Q} =
     \vdots \\
     \rho_{s_n} \alpha_{s_n} h \\
     \rho_{wv} \alpha_{wv} h
-    \end{array}\right].$$ it is possible to write the transport
+    \end{array}\right].$$ 
+    
+it is possible to write the transport
 equations in the compact form: $$\mathbf Q_t+\mathbf F(\mathbf Q)_x+\mathbf G(\mathbf Q)_y=\mathbf S_1(\mathbf Q)+\mathbf S_2(\mathbf Q) +\mathbf S_3(\mathbf Q) ,$$
 where the fluxes $\mathbf{F}$ and $\mathbf{Q}$ are
 $$\mathbf F(\mathbf Q)=
