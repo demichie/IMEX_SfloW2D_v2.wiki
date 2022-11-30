@@ -161,8 +161,7 @@ $$\mathbf F(\mathbf Q)=
 \end{array}
 \right],$$ 
 
-the source terms $\mathbf{S_1}$ and $\mathbf{S_2}$ associated
-with the topography/gravitational and friction forces are
+the source terms $\mathbf{S_1}$ and $\mathbf{S_2}$ associated with the topography/gravitational and friction forces are
 
 $$\mathbf S_1(\mathbf Q) =
 \left[
@@ -175,7 +174,8 @@ $$\mathbf S_1(\mathbf Q) =
    \vdots \\
    0
 \end{array}
-\right],\quad 
+\right],
+\quad 
 \mathbf S_2(\mathbf Q) =
 \left[
 \begin{array}{c}
