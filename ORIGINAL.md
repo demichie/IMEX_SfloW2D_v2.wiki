@@ -117,8 +117,7 @@ $$\mathbf{Q} =
     \rho_{wv} \alpha_{wv} h
     \end{array}\right].$$ 
     
-it is possible to write the transport
-equations in the compact form: 
+it is possible to write the transport equations in the compact form: 
 
 $$\mathbf Q_t+\mathbf F(\mathbf Q)_x+\mathbf G(\mathbf Q)_y=\mathbf S_1(\mathbf Q)+\mathbf S_2(\mathbf Q) +\mathbf S_3(\mathbf Q) ,$$
 
@@ -166,7 +165,9 @@ $$\mathbf S_1(\mathbf Q) =
    0
 \end{array}
 \right],
-\quad 
+$$
+
+$$
 \mathbf S_2(\mathbf Q) =
 \left[
 \begin{array}{c}
