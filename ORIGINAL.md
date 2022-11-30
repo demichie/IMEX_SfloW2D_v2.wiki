@@ -1,5 +1,4 @@
-The model is based on the Saint-Venant equations
-[@pudasaini2007avalanche; @toro2013riemann], coupled with source terms
+The model is based on the Saint-Venant equations, coupled with source terms
 describing the entrainment/loss of mass and the friction, and enriched
 with an energy equation and with transport equations for different flow
 phases/components. In fact, we assume that the flow is a homogeneous
