@@ -54,9 +54,9 @@ respect to the classical incompressible shallow water equations, we also
 model the total energy budget of the flow, by solving the following
 equation for the total mixture specific energy ( sum of internal and
 kinetic specific energies): 
-$$\begin{aligned}
-\nonumber \frac{\partial}{\partial t}\left[  \rho_m h \left( C_v T + \frac{1}{2} \left( u^2+v^2 \right) \right) \right] + \frac{\partial }{\partial x} \left(  \left[ C_v T + \frac{1}{2} \left( u^2+v^2 \right) + g' \frac{h}{2} \right] \rho_m h u \right)   \\
-\nonumber \\
+$$\frac{\partial}{\partial t}\left[  \rho_m h \left( C_v T + \frac{1}{2} \left( u^2+v^2 \right) \right) \right] + \frac{\partial }{\partial x} \left(  \left[ C_v T + \frac{1}{2} \left( u^2+v^2 \right) + g' \frac{h}{2} \right] \rho_m h u \right)   \\
+$$
+$$
 + \frac{\partial }{\partial y} \left(  \left[ C_v T + \frac{1}{2} \left( u^2+v^2 \right) + g' \frac{h}{2} \right] \rho_m h v \right)=-\rho_m  g' h \left( u \frac{\partial B}{\partial x} + v \frac{\partial B}{\partial y} \right)  \\
 \nonumber \\
 \nonumber  - \frac{1}{2} \left( u^2+v^2 \right) \sum_{i_s=1}^{n_s} (\rho_{s,i_s}D_{s,i_s})  -  \sum_{i_s=1}^{n_s} (\rho_{s,i_s}C_{s,i_s} T D_{s,i_s})  + C_a \rho_a T_a E_a + C_{wv} \rho_{wv}^b T_b E_{wv}.\end{aligned}$$
