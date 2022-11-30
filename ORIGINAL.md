@@ -196,13 +196,13 @@ $$\mathbf S_3(\mathbf Q) =
 \right].$$
 
 The model described by the equations above generalize that presented in
-@de2019imex_sflow2d for granular flows, where the mixture was treated as
+[de' Michieli Vitturi et a., 2019] for granular flows, where the mixture was treated as
 a single-phase granular fluid. In fact, by neglecting deposition and
 entrainment terms and the equation for water-vapour, the gas-particle
 mixture behaves as an homogeneous phase with constant density and
 temperature. In addition, if we use the Voellmy-Salm friction rheology,
 the system of equations becomes equivalent to that presented in
-@de2019imex_sflow2d. Here, with opportune choices of the friction terms
+[de' Michieli Vitturi et a., 2019]. Here, with opportune choices of the friction terms
 and the constitutive equations, we can apply the model to a wider range
 of geophysical flows. In particular, in the following sections, we
 present several applications of the model to the simulation of the
