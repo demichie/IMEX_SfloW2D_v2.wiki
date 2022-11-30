@@ -164,8 +164,7 @@ $$\mathbf S_1(\mathbf Q) =
    \vdots \\
    0
 \end{array}
-\right]
-$$
+\right]$$
 
 $$
 \mathbf S_2(\mathbf Q) =
