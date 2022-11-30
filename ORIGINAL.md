@@ -37,11 +37,9 @@ Introducing the notation $g'$ for the reduced gravity
 $g' = [(\rho_m - \rho_a)/\rho_m] g$, the equations for momentum
 components are:
 
-$$\label{Eq:xrhomom_cons}
-\frac{\partial \left(\rho_m hu\right)}{\partial t} + \frac{\partial }{\partial x}\left(\rho_m hu^2 + \rho_m g' \frac{h^2}{2} \right) + \frac{\partial }{\partial y} \left(\rho_m huv \right) = - \rho_m  g' h \frac{\partial B}{\partial x} + F_x - u \sum_{i_s=1}^{n_s} (\rho_{s,i_s}D_{s,i_s}) ,$$
+$$\frac{\partial \left(\rho_m hu\right)}{\partial t} + \frac{\partial }{\partial x}\left(\rho_m hu^2 + \rho_m g' \frac{h^2}{2} \right) + \frac{\partial }{\partial y} \left(\rho_m huv \right) = - \rho_m  g' h \frac{\partial B}{\partial x} + F_x - u \sum_{i_s=1}^{n_s} (\rho_{s,i_s}D_{s,i_s}) ,$$
 
-$$\label{Eq:yrhomom_cons}
-\frac{\partial \left(\rho_m hv\right)}{\partial t} + \frac{\partial }{\partial x} \left(\rho_m huv \right) + \frac{\partial }{\partial y}\left(\rho_m hv^2 + \rho_m g' \frac{h^2}{2} \right) = - \rho_m  g'  h \frac{\partial B}{\partial y} + F_{y} -v  \sum_{i_s=1}^{n_s} (\rho_{s,i_s}D_{s,i_s}).$$
+$$\frac{\partial \left(\rho_m hv\right)}{\partial t} + \frac{\partial }{\partial x} \left(\rho_m huv \right) + \frac{\partial }{\partial y}\left(\rho_m hv^2 + \rho_m g' \frac{h^2}{2} \right) = - \rho_m  g'  h \frac{\partial B}{\partial y} + F_{y} -v  \sum_{i_s=1}^{n_s} (\rho_{s,i_s}D_{s,i_s}).$$
 
 Please note that there are no terms associated with air and water vapour
 entrainment, because they do not carry any horizontal momentum into the
@@ -55,8 +53,8 @@ produces steam which can be entrained in the flow. For this reason, with
 respect to the classical incompressible shallow water equations, we also
 model the total energy budget of the flow, by solving the following
 equation for the total mixture specific energy ( sum of internal and
-kinetic specific energies): $$\begin{aligned}
-\label{Eq:energy_cons}
+kinetic specific energies): 
+$$\begin{aligned}
 \nonumber \frac{\partial}{\partial t}\left[  \rho_m h \left( C_v T + \frac{1}{2} \left( u^2+v^2 \right) \right) \right] + \frac{\partial }{\partial x} \left(  \left[ C_v T + \frac{1}{2} \left( u^2+v^2 \right) + g' \frac{h}{2} \right] \rho_m h u \right)   \\
 \nonumber \\
 + \frac{\partial }{\partial y} \left(  \left[ C_v T + \frac{1}{2} \left( u^2+v^2 \right) + g' \frac{h}{2} \right] \rho_m h v \right)=-\rho_m  g' h \left( u \frac{\partial B}{\partial x} + v \frac{\partial B}{\partial y} \right)  \\
@@ -88,7 +86,6 @@ momentum equations. For this reason in some cases, instead of the full
 energy equation as presented above, it is preferable to solve a simpler
 transport equation for the specific thermal energy $C_v T$:
 $$\begin{aligned}
-\label{Eq:temp_cons}
 \nonumber \frac{\partial}{\partial t}\left(  \rho_m h C_v T \right) + \frac{\partial }{\partial x} \left(  C_v T \rho_m h u \right) + \frac{\partial }{\partial y} \left(  C_v T \rho_m h v \right)=  \\
 \\
 \nonumber  -  \sum_{i_s=1}^{n_s} (\rho_{s,i_s}C_{s,i_s} T D_{s,i_s})  + C_a \rho_a T_a E_a + C_{wv} \rho_{wv}^b T_b E_{wv},\end{aligned}$$
@@ -102,15 +99,12 @@ temperature equation when writing the system of equations in a more
 compact form and in the description of the numerical schemes.
 
 Additional transport equations for the mass of $n_s$ solid classes and
-the water vapour are also considered: $$\label{Eq:solidmass_cons}
-\frac{\partial \alpha_{s,i_s} \rho_{s,i_s} h}{\partial t} + \frac{\partial \left( \alpha_{s,i_s} \rho_{s,i_s} hu \right)}{\partial x} + \frac{\partial \left( \alpha_{s,i_s} \rho_{s,i_s} hv \right)}{\partial y} = - \rho_{s,i_s} D_{s,i_s} ,\quad i_s=1,\dots,n_s$$
+the water vapour are also considered: $$\frac{\partial \alpha_{s,i_s} \rho_{s,i_s} h}{\partial t} + \frac{\partial \left( \alpha_{s,i_s} \rho_{s,i_s} hu \right)}{\partial x} + \frac{\partial \left( \alpha_{s,i_s} \rho_{s,i_s} hv \right)}{\partial y} = - \rho_{s,i_s} D_{s,i_s} ,\quad i_s=1,\dots,n_s$$
 
-$$\label{Eq:wv_cons}
-\frac{\partial \alpha_{wv} \rho_{wv} h}{\partial t} + \frac{\partial \left( \alpha_{wv} \rho_{wv} hu \right)}{\partial x} + \frac{\partial \left( \alpha_{wv} \rho_{wv} hv \right)}{\partial y} = \rho^b_{wv} E_{wv}$$
+$$\frac{\partial \alpha_{wv} \rho_{wv} h}{\partial t} + \frac{\partial \left( \alpha_{wv} \rho_{wv} hu \right)}{\partial x} + \frac{\partial \left( \alpha_{wv} \rho_{wv} hv \right)}{\partial y} = \rho^b_{wv} E_{wv}$$
 
 Finally, the following equation describes the temporal evolution of the
-topography: $$\label{Eq:topo_cons}
-\frac{\partial B}{\partial t} = \sum_{i_s=1}^{n_s} D_{s,i_s} .$$
+topography: $$\frac{\partial B}{\partial t} = \sum_{i_s=1}^{n_s} D_{s,i_s} .$$
 
 Introducing the vector of conservative variables $$\mathbf{Q} = 
     \left(Q_1,\dots,Q_{5+n_s}\right)^T = 
@@ -125,8 +119,7 @@ Introducing the vector of conservative variables $$\mathbf{Q} =
     \rho_{s_n} \alpha_{s_n} h \\
     \rho_{wv} \alpha_{wv} h
     \end{array}\right].$$ it is possible to write the transport
-equations in the compact form: $$\label{EQ:SWE_vector2}
-\mathbf Q_t+\mathbf F(\mathbf Q)_x+\mathbf G(\mathbf Q)_y=\mathbf S_1(\mathbf Q)+\mathbf S_2(\mathbf Q) +\mathbf S_3(\mathbf Q) ,$$
+equations in the compact form: $$\mathbf Q_t+\mathbf F(\mathbf Q)_x+\mathbf G(\mathbf Q)_y=\mathbf S_1(\mathbf Q)+\mathbf S_2(\mathbf Q) +\mathbf S_3(\mathbf Q) ,$$
 where the fluxes $\mathbf{F}$ and $\mathbf{Q}$ are
 $$\mathbf F(\mathbf Q)=
 \left[
