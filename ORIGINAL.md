@@ -127,8 +127,12 @@ $$\mathbf{Q} =
     \end{array}\right].$$ 
     
 it is possible to write the transport
-equations in the compact form: $$\mathbf Q_t+\mathbf F(\mathbf Q)_x+\mathbf G(\mathbf Q)_y=\mathbf S_1(\mathbf Q)+\mathbf S_2(\mathbf Q) +\mathbf S_3(\mathbf Q) ,$$
+equations in the compact form: 
+
+$$\mathbf Q_t+\mathbf F(\mathbf Q)_x+\mathbf G(\mathbf Q)_y=\mathbf S_1(\mathbf Q)+\mathbf S_2(\mathbf Q) +\mathbf S_3(\mathbf Q) ,$$
+
 where the fluxes $\mathbf{F}$ and $\mathbf{Q}$ are
+
 $$\mathbf F(\mathbf Q)=
 \left[
 \begin{array}{c}
@@ -155,8 +159,11 @@ $$\mathbf F(\mathbf Q)=
   \alpha_{s,n} \rho_{s,n} hv \\
   \alpha_{wv} \rho_{wv} hv
 \end{array}
-\right],$$ the source terms $\mathbf{S_1}$ and $\mathbf{S_2}$ associated
+\right],$$ 
+
+the source terms $\mathbf{S_1}$ and $\mathbf{S_2}$ associated
 with the topography/gravitational and friction forces are
+
 $$\mathbf S_1(\mathbf Q) =
 \left[
 \begin{array}{c}
@@ -183,7 +190,9 @@ $$\mathbf S_1(\mathbf Q) =
 \right]$$
 
 and the source term $\mathbf{S_3}$ associated with deposition and
-entrainment is $$\mathbf S_3(\mathbf Q) =
+entrainment is 
+
+$$\mathbf S_3(\mathbf Q) =
 \left[
 \begin{array}{c}
    - \sum_{i_s=1}^{n_s}[\rho_{s,i_s} D_{s,i_s}] + \rho_a E_a + \rho_{wv} E_{wv} \\
