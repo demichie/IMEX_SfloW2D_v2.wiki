@@ -164,9 +164,7 @@ $$\mathbf S_1(\mathbf Q) =
    \vdots \\
    0
 \end{array}
-\right]$$
-
-$$
+\right],\quad
 \mathbf S_2(\mathbf Q) =
 \left[
 \begin{array}{c}
