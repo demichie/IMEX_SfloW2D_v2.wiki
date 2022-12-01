@@ -1,8 +1,9 @@
+## Examples
+
 Here, we present some numerical simulations reproducing literature
 benchmarks and showing the capability of the numerical code to properly
 model the sub-critical and super-critical regimes, and the transition
-between them. Following @goutal1997proceedings
-[@delestre2013swashes; @michel2016well], we simulate a steady
+between them. Following Goutal (1997), Delestre et al. (2013) and Michel-Dansac et al. (2016), we simulate a steady
 one-dimensional flow in a 25 m domain with a parabolic bump on the
 bottom, where the topography is given by $$B(x) = \left\{
     \begin{array}{ll}
@@ -41,3 +42,12 @@ sub-critical flows changes in downstream conditions affect the flow
 upstream. From a numerical point of view, this is important when
 prescribing flow boundary conditions, because only for supercritical
 flows we can prescribe all flow variables at the inlet. 
+
+
+### REFERENCES
+
+*Delestre, O., Lucas, C., Ksinant, P.-A., Darboux, F., Laguerre, C., Vo, T.-N.-T., James, F., and Cordier, S.: SWASHES: a compilation of shallow water analytic solutions for hydraulic and environmental studies, International Journal for Numerical Methods in Fluids, 72, 269–300, 2013*
+
+*Goutal, N.: Proceedings of the 2nd workshop on dam-break wave simulation, Department Laboratoire National d’Hydraulique, Groupe Hydraulique Fluviale, 1997.*
+
+*Michel-Dansac, V., Berthon, C., Clain, S., and Foucher, F.: A well-balanced scheme for the shallow-water equations with topography, Computers & Mathematics with Applications, 72, 568–593, 2016*
