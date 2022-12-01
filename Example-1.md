@@ -1,5 +1,5 @@
 
-![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_B.pdf)
+![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_B.png)
 
 ![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_u.pdf)
 
