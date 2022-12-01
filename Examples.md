@@ -2,7 +2,8 @@ Here, we present some numerical simulations reproducing literature benchmarks an
 one-dimensional flow in a 25 m domain with a parabolic bump on the bottom, where the topography is given by 
 
 $$
-B(x) = 
+B(x) = \left\{
+    \right.
 $$
 
 The flow travels in the $x-$direction ($u>0$ m/s, $v=0$ m/s), with
