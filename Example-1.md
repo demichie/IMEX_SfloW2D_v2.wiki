@@ -1,8 +1,8 @@
 
-![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_B.pdf){width="8.5cm"}
-![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_u.pdf){width="8.5cm"}
-![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSub_1000_0024_B.pdf){width="8.5cm"}
-![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSub_1000_0024_u.pdf){width="8.5cm"}
+![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_B.pdf)
+![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_u.pdf)
+![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSub_1000_0024_B.pdf)
+![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSub_1000_0024_u.pdf)
 
 The first test case we present is a flow where an influx from the left
 with $h=1$ m and $u=10$ m/s, resulting in a super-critical regime
