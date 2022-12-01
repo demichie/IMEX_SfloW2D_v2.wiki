@@ -5,9 +5,10 @@ between them. Following Goutal (1997), Delestre et al. (2013) and Michel-Dansac 
 one-dimensional flow in a 25 m domain with a parabolic bump on the
 bottom, where the topography is given by 
 
-$$B(x) = \left\{
+$$
+B(x) = \left\{
     \begin{array}{ll}
-         0.2 - 0.05(x-10)^2& 8<x<12 \\
+         0.2-0.05(x-10)^2& 8<x<12 \\
          0& elsewhere  
     \end{array}
     \right.$$
