@@ -3,7 +3,9 @@ benchmarks and showing the capability of the numerical code to properly
 model the sub-critical and super-critical regimes, and the transition
 between them. Following Goutal (1997), Delestre et al. (2013) and Michel-Dansac et al. (2016), we simulate a steady
 one-dimensional flow in a 25 m domain with a parabolic bump on the
-bottom, where the topography is given by $$B(x) = \left\{
+bottom, where the topography is given by 
+
+$$B(x) = \left\{
     \begin{array}{ll}
          0.2 - 0.05(x-10)^2& 8<x<12 \\
          0& elsewhere  
