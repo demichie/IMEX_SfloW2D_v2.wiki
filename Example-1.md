@@ -1,6 +1,6 @@
 The first test case we present is a flow where an influx from the left
 with $h=1$ m and $u=10$ m/s, resulting in a super-critical regime
-($Ri<10^{-2}$), are prescribed. The example can be found in the folder:
+($Ri < 10^{-2}$), are prescribed. The example can be found in the folder:
 
 EXAMPLES/EXAMPLE_BUMP/SUPERCRITICAL
 
@@ -20,16 +20,16 @@ Please provide three arguments:
 
 Usage example of the script:
 
->> ./create_example.py 200 300 false
+> ./create_example.py 200 300 false
 
 Run the solver (this assumes that the example is in the original folder):
 
->> ../../../bin/IMEX_SfloW2D
+> ../../../bin/IMEX_SfloW2D
 
 A Python script to plot the results is provided. With this script you can choose the output and the variable to plot (h,hB,B,u,v)
 Usage example:
 
->> python plot_phys.py exampleSuper_200_0024.p_2d B hB
+> python plot_phys.py exampleSuper_200_0024.p_2d B hB
 
 A Python script to create an animation (mp4) of the simulation is also provided. This script plot the topography and animate the flow over it. The interval between frames in milliseconds has to be given as input.
 Usage example:
