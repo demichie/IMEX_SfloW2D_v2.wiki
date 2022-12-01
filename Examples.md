@@ -25,13 +25,19 @@ $$\left\lbrace
     
 By expanding the derivative on the left-hand side of the
 momentum equation, we obtain:
+
 $$u\frac{\partial u}{\partial x} + g' \frac{\partial h}{\partial x} = g' \frac{\partial B}{\partial x}$$
+
 and, by substituting the expression of $\partial u/\partial x$ computed
 from the mass equation, we have
+
 $$\left( 1 - \frac{u^2}{g'h}\right) \frac{\partial h}{\partial x} = -\frac{\partial B}{\partial x}$$
+
 which, written in terms of the Richardson number $Ri$, gives
+
 $$\label{EQ:Ri_regimes}
     \left( 1 - \frac{1}{Ri}\right) \frac{\partial h}{\partial x} = -\frac{\partial B}{\partial x}\qquad or\qquad  \left( 1 - Ri \right) \frac{\partial}{\partial x}(h+B) = \frac{\partial B}{\partial x}.$$
+
 According to these equations, the sub-critical or super-critical regime
 determines whether flow thickness $h$ and free surface $h+B$ increases
 or decreases as the fluid ascends the upstream slope of the topography.
