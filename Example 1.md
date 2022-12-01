@@ -1,58 +1,8 @@
-Here, we present some numerical simulations reproducing literature
-benchmarks and showing the capability of the numerical code to properly
-model the sub-critical and super-critical regimes, and the transition
-between them. Following @goutal1997proceedings
-[@delestre2013swashes; @michel2016well], we simulate a steady
-one-dimensional flow in a 25 m domain with a parabolic bump on the
-bottom, where the topography is given by $$B(x) = \left\{
-    \begin{array}{ll}
-         0.2 - 0.05(x-10)^2& 8<x<12 \\
-         0& elsewhere  
-    \end{array}
-    \right.$$
 
-The flow travels in the $x-$direction ($u>0$ m/s, $v=0$ m/s), with
-constant density (for simplicity $\rho=1$ kgm$^{-3}$) and constant
-temperature (energy equation is not needed). Furthermore, no friction,
-mass entrainment and deposition are considered for the test cases
-presented in this section. With these assumptions, in the steady state
-regime, we can derive from Eqs.
-([\[Eq:rhomass_cons\]](#Eq:rhomass_cons){reference-type="ref"
-reference="Eq:rhomass_cons"}-[\[Eq:xrhomom_cons\]](#Eq:xrhomom_cons){reference-type="ref"
-reference="Eq:xrhomom_cons"}) the following simpler governing equations:
-$$\left\{
-    \begin{array}{l}
-        \displaystyle\frac{\partial (hu)}{\partial x}=0   \\
-         \\
-         \displaystyle\frac{\partial }{\partial x}\left(hu^2 +\frac{1}{2}  g' h^2 \right) =  - g' h \frac{\partial B}{\partial x}
-    \end{array}
-    \right.$$ By expanding the derivative on the left-hand side of the
-momentum equation, we obtain:
-$$u\frac{\partial u}{\partial x} + g' \frac{\partial h}{\partial x} = g' \frac{\partial B}{\partial x}$$
-and, by substituting the expression of $\partial u/\partial x$ computed
-from the mass equation, we have
-$$\left( 1 - \frac{u^2}{g'h}\right) \frac{\partial h}{\partial x} = -\frac{\partial B}{\partial x}$$
-which, written in terms of the Richardson number $Ri$, gives
-$$\label{EQ:Ri_regimes}
-    \left( 1 - \frac{1}{Ri}\right) \frac{\partial h}{\partial x} = -\frac{\partial B}{\partial x}\qquad or\qquad  \left( 1 - Ri \right) \frac{\partial}{\partial x}(h+B) = \frac{\partial B}{\partial x}.$$
-According to these equations, the sub-critical or super-critical regime
-determines whether flow thickness $h$ and free surface $h+B$ increases
-or decreases as the fluid ascends the upstream slope of the topography.
-It is also important to observe that in super-critical flows, upstream
-conditions fully determine the flow immediately downstream, while in
-sub-critical flows changes in downstream conditions affect the flow
-upstream. From a numerical point of view, this is important when
-prescribing flow boundary conditions, because only for supercritical
-flows we can prescribe all flow variables at the inlet. We remark here
-that the test cases presented in this section are not meant to be
-representative of real dilute PDCs conditions, but they have been chosen
-to show the capability of the numerical model to properly simulate
-different flow regimes and their transitions.
-
-![image](./figures/exampleSuper_1000_0024_B.pdf){width="8.5cm"}
-![image](./figures/exampleSuper_1000_0024_u.pdf){width="8.5cm"}
-![image](./figures/exampleSub_1000_0024_B.pdf){width="8.5cm"}
-![image](./figures/exampleSub_1000_0024_u.pdf){width="8.5cm"}
+![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_B.pdf){width="8.5cm"}
+![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_u.pdf){width="8.5cm"}
+![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSub_1000_0024_B.pdf){width="8.5cm"}
+![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSub_1000_0024_u.pdf){width="8.5cm"}
 
 The first test case we present is a flow where an influx from the left
 with $h=1$ m and $u=10$ m/s, resulting in a super-critical regime
