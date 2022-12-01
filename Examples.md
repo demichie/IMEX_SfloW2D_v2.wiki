@@ -3,8 +3,9 @@ one-dimensional flow in a 25 m domain with a parabolic bump on the bottom, where
 
 $$B(x) = \left \lbrace
     \begin{array}{ll}
-         0.2-0.05(x-10)^2 & 8<x<12 
-             \end{array}
+         1 & 8<x<12 \\
+         0 & elsewhere  
+    \end{array}
     \right.$$
 
 The flow travels in the $x-$direction ($u>0$ m/s, $v=0$ m/s), with
