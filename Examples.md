@@ -1,5 +1,3 @@
-## Examples
-
 Here, we present some numerical simulations reproducing literature
 benchmarks and showing the capability of the numerical code to properly
 model the sub-critical and super-critical regimes, and the transition
