@@ -4,9 +4,9 @@ with $h=1$ m and $u=10$ m/s, resulting in a super-critical regime, are prescribe
 EXAMPLES/EXAMPLE_BUMP/SUPERCRITICAL
 
 This example simulate a supercritical flow over a bump. The Richardson number is small ( < $10^{-2}$ ), resulting in minor changes to flow thickness when the bump is reached.
-There is only one phase with constant density (1.D3 kg/s) and no gas. Entrainment, erosion and deposition are neglected in this example. 
+There is only one phase with constant density (1000 kg/s) and no gas. Entrainment, erosion and deposition are neglected in this example. 
 No friction is considered in this test (RHEOLOGY_FLAG=F).
-On the left boundary (supercritical) the volumetric flow and flow thickness are fixed: hu = 10.0m^2/s,  h = 1m.
+On the left boundary (supercritical) the volumetric flow and flow thickness are fixed: hu = 10m2/s,  h = 1m.
 On the right boundary (still supercritical) zero gradient boundary conditions are prescribed.
 A Python script is provided to create the input file for this example. 
 Please provide three arguments:
@@ -37,13 +37,10 @@ Usage example:
 
 
 The solution at $t=120$ s, when a steady state
-is reached, is presented in the top panel of Fig.
-[\[FIG:flow_regimes1\]](#FIG:flow_regimes1){reference-type="ref"
-reference="FIG:flow_regimes1"} in terms of the flow free surface (orange
-line, left panel) and flow velocity (right panel). In this
+is reached, is presented in the two figures below in terms of the flow free surface (orange line, left panel) and flow velocity (right panel). In this
 super-critical conditions, the fluid thickens and slows as it passes
 over the top of the obstacle, and it reaches its minimum speed at the
-crest ($x=10$m). The slope of the free surface follows the slope of the
+crest ( $x=10$ m). The slope of the free surface follows the slope of the
 obstacle, increasing before the crest and then decreasing in elevation.
 The higher the Richardson number, the smaller the effect of topography
 changes on flow thickness and on velocity, with the free surface
