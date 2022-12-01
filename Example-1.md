@@ -3,7 +3,7 @@ with $h=1$ m and $u=10$ m/s, resulting in a super-critical regime, are prescribe
 
 EXAMPLES/EXAMPLE_BUMP/SUPERCRITICAL
 
-This example simulate a supercritical flow over a bump. The Richardson number is small (<$10^-2$), resulting in minor changes to flow thickness when the bump is reached.
+This example simulate a supercritical flow over a bump. The Richardson number is small ( < $10^-2$ ), resulting in minor changes to flow thickness when the bump is reached.
 There is only one phase with constant density (1.D3 kg/s) and no gas. Entrainment, erosion and deposition are neglected in this example. 
 No friction is considered in this test (RHEOLOGY_FLAG=F).
 On the left boundary (supercritical) the volumetric flow and flow thickness are fixed: hu = 10.0m^2/s,  h = 1m.
