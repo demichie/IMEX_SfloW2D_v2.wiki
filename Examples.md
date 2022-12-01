@@ -14,7 +14,7 @@ temperature (energy equation is not needed). Furthermore, no friction,
 mass entrainment and deposition are considered for the test cases
 presented in this section. With these assumptions, in the steady state
 regime, we can derive from the equations for coensrvation of mass and momentum the following simpler governing equations:
-$$\left\{
+$$\left\lbrace
     \begin{array}{l}
         \displaystyle\frac{\partial (hu)}{\partial x}=0   \\
          \\
