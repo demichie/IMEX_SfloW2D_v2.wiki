@@ -37,10 +37,6 @@ Usage example:
 >> python plot_animated.py exampleSuper_200 100
 
 
-REFERENCES
-
-[1] Delestre, O., Lucas, C., Ksinant, P. A., Darboux, F., Laguerre, C., Vo, T. N. T., ... & Cordier, S. (2013). SWASHES: a compilation of shallow water analytic solutions for hydraulic and environmental studies. International Journal for Numerical Methods in Fluids, 72(3), 269-300.
-
 The solution at $t=120$ s, when a steady state
 is reached, is presented in the top panel of Fig.
 [\[FIG:flow_regimes1\]](#FIG:flow_regimes1){reference-type="ref"
@@ -62,3 +58,8 @@ thicker deposit than would occur over a flat terrain.
 
 ![image](https://github.com/demichie/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_u.png)
 
+
+
+###REFERENCES
+
+[1] Delestre, O., Lucas, C., Ksinant, P. A., Darboux, F., Laguerre, C., Vo, T. N. T., ... & Cordier, S. (2013). SWASHES: a compilation of shallow water analytic solutions for hydraulic and environmental studies. International Journal for Numerical Methods in Fluids, 72(3), 269-300.
