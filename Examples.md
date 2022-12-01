@@ -14,13 +14,16 @@ temperature (energy equation is not needed). Furthermore, no friction,
 mass entrainment and deposition are considered for the test cases
 presented in this section. With these assumptions, in the steady state
 regime, we can derive from the equations for coensrvation of mass and momentum the following simpler governing equations:
+
 $$\left\lbrace
     \begin{array}{l}
         \displaystyle\frac{\partial (hu)}{\partial x}=0   \\
          \\
          \displaystyle\frac{\partial }{\partial x}\left(hu^2 +\frac{1}{2}  g' h^2 \right) =  - g' h \frac{\partial B}{\partial x}
     \end{array}
-    \right.$$ By expanding the derivative on the left-hand side of the
+    \right.$$ 
+    
+By expanding the derivative on the left-hand side of the
 momentum equation, we obtain:
 $$u\frac{\partial u}{\partial x} + g' \frac{\partial h}{\partial x} = g' \frac{\partial B}{\partial x}$$
 and, by substituting the expression of $\partial u/\partial x$ computed
