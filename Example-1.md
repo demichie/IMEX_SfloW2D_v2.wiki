@@ -33,7 +33,7 @@ Usage example:
 A Python script to create an animation (mp4) of the simulation is also provided. This script plot the topography and animate the flow over it. The interval between frames in milliseconds has to be given as input.
 Usage example:
 
->> python plot_animated.py exampleSuper_200 100
+> python plot_animated.py exampleSuper_200 100
 
 
 The solution at $t=120$ s, when a steady state
