@@ -1,1 +1,0 @@
-In this section we present some of the examples from the repository of the code.
