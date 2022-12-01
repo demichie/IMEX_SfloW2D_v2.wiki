@@ -3,7 +3,7 @@ one-dimensional flow in a 25 m domain with a parabolic bump on the bottom, where
 
 $$B(x) = \left \lbrace
     \begin{array}{ll}
-         1 & 2 \\
+         0.2-0.05(x-10)^2 & 1 \\
          0 & elsewhere  
     \end{array}
     \right.$$
