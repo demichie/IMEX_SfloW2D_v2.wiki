@@ -50,7 +50,7 @@ in correspondence to the decrease in velocity over the obstacle,
 deposition rate would increase for supercritical flows, leaving a
 thicker deposit than would occur over a flat terrain.
 
-![image](https://github.com/demichie/wiki/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_B.png)
+![image](https://raw.githubusercontent.com/wiki/demichie/IMEX_SfloW2D_v2/imgs/exampleSuper_1000_0024_B.png)
 
 ![image](https://github.com/demichie/wiki/IMEX_SfloW2D_v2/blob/master/IMGS/exampleSuper_1000_0024_u.png)
 
