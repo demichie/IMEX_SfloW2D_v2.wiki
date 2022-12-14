@@ -56,6 +56,6 @@ thicker deposit than would occur over a flat terrain.
 
 
 
-###REFERENCES
+## REFERENCES
 
 [1] Delestre, O., Lucas, C., Ksinant, P. A., Darboux, F., Laguerre, C., Vo, T. N. T., ... & Cordier, S. (2013). SWASHES: a compilation of shallow water analytic solutions for hydraulic and environmental studies. International Journal for Numerical Methods in Fluids, 72(3), 269-300.
