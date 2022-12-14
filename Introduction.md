@@ -1,1 +1,0 @@
-We briefly describe here the equations adopted to describe a gas-particle flow with temperature-dependent density, under the assumption that the flow propagates at atmospheric pressure, and that the effects of compressibility are negligible. 
