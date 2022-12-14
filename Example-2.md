@@ -4,8 +4,11 @@ EXAMPLES/EXAMPLE_BUMP/SUBCRITICAL
 
 There is only one phase with constant density (1000 kg/s) and no gas or solid particles. Entrainment, erosion and deposition are neglected in this example. 
 No friction is considered in this test (RHEOLOGY_FLAG=F).
+
 On the left boundary (supercritical) the volumetric flow is fixed (hu = 10m$^2$/s), while a zero-gradient boundary conditions is prescribed for h.
+
 On the right boundary a zero-gradient boundary conditions is prescribed for the volumetric flow rate, while flow thickness is fixed (h=2m).
+
 A Python script is provided to create the input file for this example. 
 You must provide two arguments:
 
