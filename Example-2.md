@@ -24,12 +24,12 @@ Run the solver (this assumes that the example is in the original folder):
 A Python script to plot the results is provided. With this script you can choose the output and the variable to plot (h,hB,B,u,v)
 Usage example:
 
-> python plot_phys.py exampleSuper_200_0024.p_2d B hB
+> python plot_phys.py exampleSub_200_0024.p_2d B hB
 
 A Python script to create an animation (mp4) of the simulation is also provided. This script plot the topography and animate the flow over it. The interval between frames in milliseconds has to be given as input.
 Usage example:
 
-> python plot_animated.py exampleSuper_200 100
+> python plot_animated.py exampleSub_200 100
 
 
 The numerical solution at $t=120s$, corresponding to a steady state, is presented in the two figures below in terms of the flow free surface (orange line, top panel) and flow velocity (bottom panel). In this case, the fluid thins and accelerates as it crosses the top of the obstacle, reaching its maximum speed and minimum thickness at the crest. The free surface also decreases where the bottom slope is positive, while it increases after reaching the bottom crest. 
