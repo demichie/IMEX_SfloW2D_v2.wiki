@@ -1,6 +1,6 @@
 [[Home]]
 
-# The model
+# [[The model]]
 [[Introduction]]
 
 [[Equations]]
