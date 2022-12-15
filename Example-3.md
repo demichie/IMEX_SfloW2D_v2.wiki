@@ -48,6 +48,9 @@ Then, execute the python script
 
 The new file can be plotted with Paraview.
 
+![image](https://raw.githubusercontent.com/wiki/demichie/IMEX_SfloW2D_v2/imgs/exampleSuper_1000_0024_B.png)
+
+
 ### REFERENCES
 
 [1] Bursik, M. I. & Woods, A. W. The dynamics and thermodynamics of large ash flows. Bulletin of Volcanology, 1996, 58, 175-193 
