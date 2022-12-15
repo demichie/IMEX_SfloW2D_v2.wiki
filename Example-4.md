@@ -21,6 +21,12 @@ Then, execute the python script
 
 The new file can be plotted with Paraview.
 
+![image](https://raw.githubusercontent.com/wiki/demichie/IMEX_SfloW2D_v2/imgs/example_CF_00s.png)
+![image](https://raw.githubusercontent.com/wiki/demichie/IMEX_SfloW2D_v2/imgs/example_CF_10s.png)
+![image](https://raw.githubusercontent.com/wiki/demichie/IMEX_SfloW2D_v2/imgs/example_CF_20s.png)
+![image](https://raw.githubusercontent.com/wiki/demichie/IMEX_SfloW2D_v2/imgs/example_CF_30s.png)
+
+
 
 [1] A fast, calibrated model for pyroclastic density currents kinematics and hazard
 TE Ongaro, S Orsucci, F Cornolti
