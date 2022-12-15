@@ -48,6 +48,8 @@ Then, execute the python script
 
 The new file can be plotted with Paraview.
 
+The solution at t=200s for a supercritical flow with initial Ri=0.1 is shown in the figure below. The solution is computed only for the cells of the computational domain outside (fully or partially) $R=2000$ m. The color of the free surface on the left panel represents flow thickness. The plots of thickness and velocity along a radial section are shown in the right panels. 
+
 ![image](https://raw.githubusercontent.com/wiki/demichie/IMEX_SfloW2D_v2/imgs/exampleSuper_1000_0024_B.png)
 
 
