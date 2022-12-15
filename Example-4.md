@@ -10,18 +10,19 @@ This example show the simulation of a collapse of a dilute gas-particle mixture 
      ALPHAS_COLLAPSE = 0.015D0 , 
      /
 
-To run the example, unzip first the topography file.
+To run the example, unzip the topography file.
 
->> unzip topo.zip
+> unzip topo.zip
 
 Once the topography file is unzipped, launch the solver:
 
->> ../../bin/IMEX_SfloW2D
+> ../../bin/IMEX_SfloW2D
 
-Several output files are created as ESRI ascii files (*.asc) and they can be plotted with a GIS.
+For this simulation, *.p2d output files are created (OUTPUT_PHYS_FLAG=T). If you prefer ESRI ascii files (*.asc) that can be plotted with a GIS, you should set in the input file OUTPUT_ESRI_FLAG=T. 
 
-A script to convert the output of the model in NetCDF4 format is provided in the UTILS folder.
-First create a simbolic link of the script in this folder:
+A script to convert *.p2d files in NetCDF4 format is provided in the UTILS folder.
+
+First create a symbolic link of the script in this folder:
 
 >> ln -s ../../UTILS/p2d_to_netCDF4.py .
 
