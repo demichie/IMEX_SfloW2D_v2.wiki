@@ -28,7 +28,7 @@ You have to provide six arguments to the Python script:
 
 Usage example of the script:
 
->> python create_example.py 200 2000 2000 900 0.9 0.8
+>> python create_example.py 200 2000 2000 900 0.1 0.8
 
 Once the input file (IMEX_SfloW2D.inp) is created, launch the solver:
 
