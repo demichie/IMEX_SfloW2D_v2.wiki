@@ -1,5 +1,4 @@
-The first test case we present is a flow where an influx from the left
-with $h=1$ m and $u=10$ m/s, resulting in a super-critical regime, are prescribed. The example can be found in the folder:
+This example is a simulation of a 1D flow with an influx from the left with $h=1$ m and $u=10$ m/s, resulting in a super-critical regime. The example can be found in the folder:
 
 EXAMPLES/EXAMPLE_BUMP/SUPERCRITICAL
 
